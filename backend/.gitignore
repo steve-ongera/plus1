@@ -1,11 +1,24 @@
-venv/
-.venv/
-__pycache__/
-*.py[cod]
+# --- Secrets / local config ---
 .env
-db.sqlite3
-media/
-staticfiles/
-.DS_Store
+.env.*
+!.env.example
+
+# --- Dependencies + build ---
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# --- Logs ---
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# --- Editors / OS ---
+.vscode/*
+!.vscode/extensions.json
 .idea/
-.vscode/
+*.swp
+.DS_Store
+Thumbs.db
